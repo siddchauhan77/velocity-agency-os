@@ -1,0 +1,10 @@
+{
+  "name": "velocity-agency-os",
+  "version": "1.0.0",
+  "description": "24 agency automation skills from Daniel Bustamante (Velocity): 6 original agency workflows (content planning, pre-sales prep, proposal creation, writer briefs, lead magnet pack, Notion client portal) + 10 lead magnet skills + 8 email copywriting skills.",
+  "author": {
+    "name": "Daniel Bustamante (Velocity) — adapted by Sidd Chauhan"
+  },
+  "installedBy": "Sidd Chauhan",
+  "keywords": ["agency", "sales", "content", "proposals", "lead-magnets", "email-copywriting", "notion", "ghostwriting", "velocity", "newsletters"]
+}
